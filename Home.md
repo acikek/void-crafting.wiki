@@ -1,1 +1,1 @@
-Welcome to the void-crafting wiki!
+Welcome to the Void Crafting wiki!
