@@ -36,6 +36,14 @@ The `Identifier` string of the world that the result will spawn in. Defaults to 
 "world": "minecraft:overworld"
 ```
 
+### `absolute`
+
+Whether the result items should spawn around the position that the item fell into the void at. Defaults to `false`, which spawns the items around `0, 0`. All other coordinate offsets still apply.
+
+```json
+"absolute": true
+```
+
 ### `result`
 
 An `ItemStack` object, like those found in [vanilla recipe types](https://minecraft.fandom.com/wiki/Recipe).
