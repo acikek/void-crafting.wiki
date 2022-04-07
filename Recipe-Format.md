@@ -44,6 +44,14 @@ Whether the result items should spawn around the position that the item fell int
 "absolute": true
 ```
 
+### `replicate`
+
+Whether the result should be a copy of the input item. If `true`, the `result` field becomes optional. Defaults to `false`.
+
+```json
+"replicate": true
+```
+
 ### `result`
 
 An `ItemStack` object, like those found in [vanilla recipe types](https://minecraft.fandom.com/wiki/Recipe).
